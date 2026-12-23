@@ -14,3 +14,5 @@ Plaatjes voor Discord van NINTEH_ (Ninteh Community).
 ![Voorbeeld naamplaat](ninteh-nameplate-voorbeeld.png)
 
 `ninty-neon.css`: neon-thema voor het Ninty-dashboard (wordt achter `dashboard/public/style.css` geplakt).
+
+`homepage-achtergrond.jpg`: 1920×1080 neon-skyline als achtergrond voor Homepage.
