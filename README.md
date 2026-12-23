@@ -15,4 +15,4 @@ Plaatjes voor Discord van NINTEH_ (Ninteh Community).
 
 `ninty-neon.css`: neon-thema voor het Ninty-dashboard (wordt achter `dashboard/public/style.css` geplakt).
 
-`homepage-achtergrond.jpg` (druk) en `homepage-achtergrond-rustig.jpg` (rustig) en `homepage-achtergrond-ninty.jpg` (rustig, Ninty op het dak): 1920×1080 neon-skyline als achtergrond voor Homepage.
+`homepage-achtergrond.jpg` (druk) en `homepage-achtergrond-rustig.jpg` (rustig) en `homepage-achtergrond-ninty.jpg` (rustig, Ninty op het dak) en `homepage-achtergrond-maan.jpg` (Ninty als maan): 1920×1080 neon-skyline als achtergrond voor Homepage.
