@@ -18,3 +18,4 @@ Plaatjes voor Discord van NINTEH_ (Ninteh Community).
 `homepage-achtergrond.jpg` (druk) en `homepage-achtergrond-rustig.jpg` (rustig) en `homepage-achtergrond-ninty.jpg` (rustig, Ninty op het dak) en `homepage-achtergrond-maan.jpg` (Ninty als maan) en `homepage-achtergrond-paraplu.jpg` (Ninty met paraplu in de regen): 1920×1080 neon-skyline als achtergrond voor Homepage.
 
 - `ninty-servericoon.webp` (256 px) en `ninty-servericoon-128.webp` / `ninty-servericoon-128.gif` (128 px): bewegend servericoon van Ninty.
+- `ninty-iconen/`: stilstaande icoontjes (favicon, app-iconen, rond plaatje voor de rankkaart) uit het servericoon.
