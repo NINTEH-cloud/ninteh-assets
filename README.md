@@ -19,3 +19,4 @@ Plaatjes voor Discord van NINTEH_ (Ninteh Community).
 
 - `ninty-servericoon.webp` (256 px) en `ninty-servericoon-128.webp` / `ninty-servericoon-128.gif` (128 px): bewegend servericoon van Ninty.
 - `ninty-iconen/`: stilstaande icoontjes (favicon, app-iconen, rond plaatje voor de rankkaart) uit het servericoon.
+- `homepage-achtergrond-logo.jpg`: achtergrond met het NINTEH-neonlogo, stad, maan, regen en hartjes (past bij de Discord-banner).
