@@ -21,3 +21,4 @@ Plaatjes voor Discord van NINTEH_ (Ninteh Community).
 - `ninty-iconen/`: stilstaande icoontjes (favicon, app-iconen, rond plaatje voor de rankkaart) uit het servericoon.
 - `homepage-achtergrond-logo.jpg`: achtergrond met het NINTEH-neonlogo, stad, maan, regen en hartjes (past bij de Discord-banner).
 - `ninteh-avatar.png` + `ninteh-iconen/`: roze-blauwe Ninty als profielfoto, favicon, app-iconen en rankkaart.
+- `streamlabs/`: alerts (follow, sub, raid, donatie), stinger en webcamrand voor de stream.
